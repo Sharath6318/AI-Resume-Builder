@@ -1,0 +1,62 @@
+### APi call for create user
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username" : "python02",
+    "email" : "python112@gamil.com",
+    "phone" : 12345679889,
+    "password" : "password@123"
+}
+
+
+##django
+# {"refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3MjkwMzM1MiwiaWF0IjoxNzcyODE2OTUyLCJqdGkiOiI3ZjNmODRjODg2ZGE0Mzg0OTQyNmI2YTE5Y2QyMDhmNCIsInVzZXJfaWQiOiIzIn0.iH3yBxkG6HPrEB330iEInFcSeD9xCT7C3fxfTsgXA30",
+# "access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcyODE3MjUyLCJpYXQiOjE3NzI4MTY5NTIsImp0aSI6ImVkMzhlNzI3YWQ0NDRhMzg5ZmU5ZTU4NjRjZDM3OGExIiwidXNlcl9pZCI6IjMifQ.hkrjX9rDROz06_VLKNM-1uaNhXnik9QIvwEvanLqOpo"}
+
+### APi call for Token
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username" : "python",
+    "password" : "password@123"
+}
+
+
+### Api call for access Token
+POST http://127.0.0.1:8000/token/refresh/
+Content-Type: application/json 
+
+{
+    "refresh" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3Mjg5MTcxOSwiaWF0IjoxNzcyODA1MzE5LCJqdGkiOiI2YzhlNDMyOThiOWQ0NDRiOTdiZWFiZDk5YmI4ZTcwNSIsInVzZXJfaWQiOiIxIn0.nqJjxVCwTw1loJnmeYAPa7cexZ2QsGW9RnARsmV_plg"
+}
+
+
+### API CALL FOR PRO
+POST http://127.0.0.1:8000/profile/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcyODYxNzE2LCJpYXQiOjE3NzI4NTQ1MTYsImp0aSI6ImE0OWQ1OWQ5ZWRjNTQzZmZhY2MwZGE0YWNmODkwMjllIiwidXNlcl9pZCI6IjIifQ.g3fNS4fNUdo1jXpWiNbPNnChThl2h7bMW5XWkVdJJW4
+
+{
+    "location" : "thrissur",
+    "linkedin"  :"https://www.linkedin.com/in/",
+    "github" : "https://github.com/Sharath6318/python-works"
+}
+
+### api call fir list profile
+GET http://127.0.0.1:8000/profile/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcyODY1Mjg2LCJpYXQiOjE3NzI4NTgwODYsImp0aSI6ImQ4YTRjZmU1NjQ5NTQ1NmZiYTczMDBlOTUyZjI2NThhIiwidXNlcl9pZCI6IjEifQ.OvjHJkUL0VwRXgpr3pUimfvdOiQYI5WfwC1FR5wL5Vg
+
+### Api call for Get Resume
+POST http://127.0.0.1:8000/resume/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzczMTU3OTg4LCJpYXQiOjE3NzMxNTA3ODgsImp0aSI6Ijg1Y2E3YjNlNTJiZjQ3ZDRhZjFmNDg1NzQyNTg4MWRmIiwidXNlcl9pZCI6IjEifQ.5gy2aT3Y0Yr0K_7YIjvWaAb98ikSmZYwPXtI9yIFX0s
+
+{
+    "job_role" : "python developer"
+}
+
+
+
